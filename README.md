@@ -1,4 +1,4 @@
-# .github
+# Lastoria Royal College of Science on GitHub
 
 This repository contains the public profile and community guidelines for the Lastoria Royal College of Science (LRCS).
 
