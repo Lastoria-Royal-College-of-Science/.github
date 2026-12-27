@@ -52,6 +52,8 @@ Cite sources for claims, data, and adapted material. Respect the project's licen
 
 ## Responsible use of AI
 
+Before asking an AI tool to make changes, read the project's README and contribution guidelines. Ask the tool to read them and identify the rules and checks that apply to your task. If it cannot access the files, provide the relevant excerpts you are authorized to share.
+
 You remain responsible for contributions prepared with AI assistance. Review the changes, verify claims and references against their sources, and check that you can explain the result.
 
 ## Security and privacy
